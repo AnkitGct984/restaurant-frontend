@@ -1,0 +1,49 @@
+.kitchen-page { display: flex; flex-direction: column; gap: var(--sp-6); }
+
+.kitchen-stats {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: var(--sp-4);
+  background: var(--clr-surface); border: 1px solid var(--clr-border);
+  border-radius: var(--r-lg); padding: var(--sp-5);
+}
+.kitchen-stat { text-align: center; }
+.kitchen-stat-num   { font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; line-height: 1; }
+.kitchen-stat-label { font-size: .78rem; color: var(--clr-text3); text-transform: uppercase; letter-spacing: .08em; margin-top: var(--sp-1); }
+
+.kitchen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--sp-5); }
+
+.kitchen-card {
+  background: var(--clr-surface); border: 1px solid var(--clr-border);
+  border-radius: var(--r-lg); padding: var(--sp-5);
+  display: flex; flex-direction: column; gap: var(--sp-4);
+  transition: border-color var(--t-base);
+}
+.kitchen-card.urgent { border-color: var(--clr-error); box-shadow: 0 0 20px rgba(231,76,60,.15); animation: glow 2s ease-in-out infinite; }
+.kcard-header { display: flex; justify-content: space-between; align-items: flex-start; }
+.kcard-id     { font-weight: 700; color: var(--clr-gold); font-size: 1rem; }
+.kcard-meta   { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.kcard-elapsed{ font-size: .8rem; color: var(--clr-text3); }
+.kcard-elapsed.urgent-text { color: var(--clr-error); font-weight: 700; }
+
+.kcard-items { display: flex; flex-direction: column; gap: var(--sp-3); }
+.kitem {
+  background: var(--clr-surface2); border-radius: var(--r-md); padding: var(--sp-3);
+  display: flex; flex-direction: column; gap: var(--sp-2);
+}
+.kitem-info  { display: flex; align-items: flex-start; gap: var(--sp-3); }
+.kitem-qty   { background: var(--clr-gold); color: #0D0A0B; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .82rem; flex-shrink: 0; }
+.kitem-name  { font-size: .9rem; font-weight: 600; color: var(--clr-text); }
+.kitem-actions { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+.kstatus-btn {
+  padding: 2px 10px; border-radius: var(--r-full);
+  font-size: .72rem; font-weight: 600; text-transform: capitalize;
+  border: 1px solid var(--clr-border); background: none; color: var(--clr-text3);
+  cursor: pointer; transition: all var(--t-fast);
+}
+.kstatus-btn.active  { background: var(--clr-gold-dim); border-color: var(--clr-gold); color: var(--clr-gold); }
+.kstatus-btn:hover   { border-color: var(--clr-gold); color: var(--clr-gold); }
+
+.kcard-note { background: rgba(243,156,18,.1); border: 1px solid rgba(243,156,18,.3); border-radius: var(--r-md); padding: var(--sp-3); font-size: .85rem; color: var(--clr-warning); }
+
+.kitchen-empty { text-align: center; padding: var(--sp-16); display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); }
+
+@media (max-width: 640px) { .kitchen-stats { grid-template-columns: repeat(2,1fr); } }
