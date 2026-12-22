@@ -93,7 +93,7 @@ REACT_APP_RAZORPAY_KEY_ID=rzp_test_your_key
 npm run build
 ```
 
-Outputs static files to `build/` — deploy to Vercel, Netlify, or any static host. Make sure to set the env vars on your hosting platform too.
+Outputs static files to `build/` — deploy to Vercel, Netlify, or any static host. Make sure to set the env vars on your hosting platform too.1
 
 ---
 
