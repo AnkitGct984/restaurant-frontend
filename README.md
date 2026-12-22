@@ -99,4 +99,4 @@ Outputs static files to `build/` — deploy to Vercel, Netlify, or any static ho
 
 ## 🔗 Connects To
 
-This frontend is built for the companion **Restaurant Management Backend** (Node.js/Express/MongoDB/Socket.IO). Make sure the backend is running and `.env` points to the right API URL before starting.1
+This frontend is built for the companion **Restaurant Management Backend** (Node.js/Express/MongoDB/Socket.IO). Make sure the backend is running and `.env` points to the right API URL before starting.
